@@ -409,3 +409,155 @@ body.dark-mode .gallery-card {
     }
 
 }
+
+
+/* IMD318: education table and semantic ordered list */
+.table-kicker {
+    margin-top: 55px;
+    margin-bottom: 20px;
+}
+
+.education-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid rgba(128, 128, 128, 0.28);
+}
+
+.education-table {
+    width: 100%;
+    min-width: 650px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.education-table caption {
+    padding: 16px 18px;
+    text-align: left;
+    font-size: 0.85rem;
+    letter-spacing: 0.04em;
+    opacity: 0.75;
+}
+
+.education-table th,
+.education-table td {
+    padding: 17px 18px;
+    border-top: 1px solid rgba(128, 128, 128, 0.22);
+    line-height: 1.6;
+    vertical-align: top;
+}
+
+.education-table thead th {
+    background: rgba(225, 6, 0, 0.10);
+    color: #e10600;
+    font-size: 0.78rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.education-table tbody th {
+    font-weight: 700;
+}
+
+.education-table tbody tr:hover {
+    background: rgba(128, 128, 128, 0.06);
+}
+
+.portfolio-ordered-list {
+    max-width: 900px;
+    margin: 20px 0 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: internship-step;
+}
+
+.portfolio-ordered-list li {
+    counter-increment: internship-step;
+    position: relative;
+    margin: 0 0 14px;
+    padding: 18px 20px 18px 68px;
+    border: 1px solid rgba(128, 128, 128, 0.28);
+    line-height: 1.7;
+    background: rgba(128, 128, 128, 0.04);
+}
+
+.portfolio-ordered-list li::before {
+    content: counter(internship-step, decimal-leading-zero);
+    position: absolute;
+    left: 20px;
+    top: 17px;
+    color: #e10600;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+}
+
+
+/* ==================================================
+   BORDER PANELS — BIODATA & EXPERIENCE
+   ================================================== */
+.outlined-panel {
+  border: 1px solid var(--line);
+  padding: 30px;
+  background: transparent;
+}
+.biodata-panel,
+.experience-panel {
+  border-color: var(--line);
+}
+@media (max-width: 768px) {
+  .outlined-panel {
+    padding: 20px;
+  }
+}
+
+
+/* ==================================================
+   INFO LIST — FULL TABLE BORDER
+   ================================================== */
+.info-list {
+  border:  1px solid var(--line);
+}
+.info-list div {
+  padding: 15px 20px;
+}
+.info-list div:last-child {
+  border-bottom: 0;
+}
+@media (max-width: 768px) {
+  .info-list div {
+    padding: 14px 12px;
+    grid-template-columns: 100px 1fr;
+  }
+}
+
+
+/* Experience details: complete bordered table-style block */
+.experience-panel .info-list {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 30px;
+  border: 1px solid var(--line);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.experience-panel .info-list > div {
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0;
+  padding: 15px 20px;
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr);
+  gap: 15px;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+}
+.experience-panel .info-list > div:last-child {
+  border-bottom: 0;
+}
+@media (max-width: 768px) {
+  .experience-panel .info-list > div {
+    grid-template-columns: 100px minmax(0, 1fr);
+    padding: 14px 12px;
+    gap: 12px;
+  }
+}
